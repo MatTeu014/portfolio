@@ -1,7 +1,7 @@
 /*Variáveis de estilização*/
 :root{
 
-	/*Cores
+	/*Cores Tema Claro
 	--cor-fundo: rgb(41, 46, 51);
 	--cor-fundo2: rgb(45, 50, 55);
 	--cor-fundo-cabecalho: #3E5678;
@@ -14,7 +14,7 @@
 	--cor-fundo-titulo-tag: #3E5678;
 	*/
 	
-	/*Cores Alternativas*/
+	/* Cores Tema Escuro */
 	--cor-fundo: #000000;
   --cor-fundo2: #141414;
 	--cor-fundo-cabecalho: #141414;
@@ -40,6 +40,20 @@
 
 }
 /*==========================*/
+
+/*Quando o javaScript mudar a classe do body para "body claro", essas cores que vão passar a valer para todo o conteúdo, assim trocando as cores de tudo*/
+.body.claro{
+  --cor-fundo: rgb(41, 46, 51);
+	--cor-fundo2: rgb(45, 50, 55);
+	--cor-fundo-cabecalho: #3E5678;
+	--cor-fundo-blocos: #3E5678;
+	--cor-fundo-blocos2: #529aff;
+	--cor-border: #529aff;
+	--cor-titulo: #ffffff;
+	--cor-texto: #ffffff;
+	--cor-titulo-tag: #ffffff;
+	--cor-fundo-titulo-tag: #3E5678;
+}
 
 /*Tudo*/
 *{
@@ -193,6 +207,15 @@ a{
 .nome span{
   color: var(--cor-titulo);
 }
+
+/*Como o botao de trocar tema vai parecer*/
+.botaoTrocarTema{
+  background: none;
+  border: none;
+  font-size: 30px;
+  color: var(--cor-border);
+}
+
 /*========*/
 
 /*APRESENTAÇÃO*/
@@ -593,8 +616,9 @@ com auto-fit + minmax. Chamado de grid "inteligente"*/
   .saudacao{
     font-family: var(--cor-border);
     font-size: 20px;
-    color: #00ff00;
+    color: var(--cor-texto);
     margin-bottom: 12px;
   }
 
 } 
+
